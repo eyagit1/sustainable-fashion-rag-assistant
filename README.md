@@ -1,5 +1,5 @@
 # 🌿 Sustainable & Slow Fashion RAG Assistant
-
+the link of the deployment:https://sustainable-fashion-rag-assistant.streamlit.app/
 Question-answering assistant over a small corpus of EU documents on fast fashion, textile waste and the circular economy.
 Every answer is generated only from retrieved passages and cites its sources (file + page). When the corpus does not cover a question, the assistant says so instead of guessing.
 
